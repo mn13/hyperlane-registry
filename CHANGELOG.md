@@ -1,5 +1,19 @@
 # @hyperlane-xyz/registry
 
+## 25.2.0
+
+### Minor Changes
+
+- 6caf1d0: added Nexus NEX warp route on ethereum and bsc
+
+### Patch Changes
+
+- 01622b5: Add mUSD (Ethereum, Monad) warp route on the new EvmM0Portal. Split mUSD into two route configs: musd (Ethereum/Monad on EvmM0Portal) and musd-portal-lite (BSC/Ethereum/Linea on EvmM0PortalLite, to be deprecated).
+- 6f42435: Removed warp fees from NEX/bsc route
+- 73a4fe6: Update Eden interchainSecurityModule address and add quotedCalls address.
+- ae70d4a: Updated Krown reorgPeriod to finalized.
+- f4dc4ab: Update Zero Network block explorer to https://explorer.zero.network
+
 ## 25.1.0
 
 ### Minor Changes
